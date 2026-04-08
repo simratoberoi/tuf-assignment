@@ -628,8 +628,6 @@
   }
 
   .shortcut-legend {
-    right: 10px;
-    bottom: 10px;
-    width: min(190px, 86vw);
+    display: none;
   }
 }
