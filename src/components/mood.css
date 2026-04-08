@@ -1,0 +1,22 @@
+.mood-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.mood-dot--none {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.mood-dot--green {
+  background: #2dd36f;
+}
+
+.mood-dot--amber {
+  background: #ffb020;
+}
+
+.mood-dot--red {
+  background: #ff5f56;
+}
